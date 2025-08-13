@@ -5,4 +5,4 @@ An extension of this approach to class-structured populations to allow for biase
 
 https://esajournals.onlinelibrary.wiley.com/doi/full/10.1890/ES14-00148.1
 
-These models use count prior data augmentation: https://github.com/benaug/SCR-Count-Prior-Data-Augmentation
+These models use N-prior data augmentation: https://github.com/benaug/SCR-N-Prior-Data-Augmentation
